@@ -1,0 +1,110 @@
+{
+  "learnPlay": {
+    "title": "学习与玩乐",
+    "subtitle": "通过共同经验教育——打破迷思、聆听社群声音，并通过真实故事深入了解。",
+    "cta": "我们打破的每个迷思都连结到一个真实的 Love 21 故事——以及一种",
+    "getInvolved": "参与我们",
+    "moves": {
+      "title": "21 步",
+      "description": "打破今日迷思，练习真正的融合技巧，与 Captain 21 一起游历香港。",
+      "badge": "每日"
+    },
+    "quiz": {
+      "title": "迷思 vs 事实测验",
+      "description": "10 条快速问题，测试你对自闭症、唐氏综合征、ADHD 及融合实践的认识。",
+      "badge": "测验"
+    },
+    "videos": {
+      "title": "短片",
+      "description": "供家庭、志愿者及社区伙伴观看的神经多样性教育短片。",
+      "badge": "视频"
+    },
+    "resources": {
+      "title": "资源",
+      "description": "Love 21 档案库及延伸阅读——真实故事及精选神经多样性文章。",
+      "badge": "故事"
+    }
+  },
+  "ourStory": {
+    "title": "我们的故事",
+    "p1": "LOVE 21 是一间致力通过运动、营养及全方位支持计划，赋能香港唐氏综合征及自闭症社群的慈善机构。",
+    "p2": "自 2021 年推出全面营养计划以来，我们在现有运动课程之外，亦提供一对一营养支持。",
+    "p3": "我们最近亦扩展服务，为社群家长提供辅导支持。"
+  },
+  "donate": {
+    "title": "捐款",
+    "subtitle": "你的捐赠支持香港神经多样性社群的营养、运动及家庭支持。"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "如你想加入我们的计划、捐款、做志愿者或了解更多信息，欢迎联系我们。我们期待你的来信！",
+    "memberRegistration": "会员登记请<membersLink>在此填写表格</membersLink>。志愿服务请查看<volunteerLink>志愿者页面</volunteerLink>了解详情及报名。",
+    "partnership": "合作查询请联系 Jeff（创办人／行政总裁）：<email>jeff@love21foundation.com</email>",
+    "otherEnquiries": "其他查询请填写表格或电邮至 <email>info@love21foundation.com</email>",
+    "spaceTitle": "Love 21 Space",
+    "spaceAddress": "九龙新蒲岗乐合街 21 号 Trium Lab 2 楼",
+    "officeTitle": "Love 21 办公室（通讯地址）",
+    "officeAddress": "九龙新蒲岗乐合街 21 号 Trium Lab 11 楼 1102 室"
+  },
+  "wishlist": {
+    "title": "愿望清单",
+    "subtitle": "帮助 Love 21 成员获得训练、学习、创意及日常参与所需的实用工具。"
+  },
+  "newsletter": {
+    "title": "通讯",
+    "subtitle": "紧贴 Love 21 社群的计划、活动及故事。",
+    "signupTitle": "订阅 Love 21 Foundation 通讯",
+    "unsubscribe": {
+      "title": "通讯偏好",
+      "processing": "处理中…",
+      "returnHome": "返回 Love 21"
+    }
+  },
+  "traffic": {
+    "title": "流量与分析",
+    "subtitle": "实时网站参与度及影响力指标",
+    "aboutTitle": "关于此数据",
+    "aboutBody": "此仪表板从 Google Analytics 通过 Looker Studio 撷取数据。指标可能滞后最多 24 小时。"
+  },
+  "shop": {
+    "title": "愿望清单",
+    "subtitle": "帮助 Love 21 会员获得训练、学习、创意及日常参与所需的实用工具。"
+  },
+  "storiesMedia": {
+    "title": "故事与媒体",
+    "soMuchAbility": "无限可能"
+  },
+  "ourProgrammes": {
+    "title": "我们的计划",
+    "subtitle": "以能力为先的运动、营养、家庭及企业社会责任计划。"
+  },
+  "joinUs": {
+    "title": "加入我们",
+    "subtitle": "实习机会",
+    "subtitleLong": "以会员、志愿者或伙伴身份成为 Love 21 社群的一份子。"
+  },
+  "members": {
+    "title": "会员",
+    "subtitle": "Love 21 会员及家庭的信息与资源。",
+    "whatHappensNext": "下一步会怎样",
+    "stepsTitle": "简单的第一步",
+    "steps": [
+      "告诉我们你是谁及如何联络你。",
+      "Love 21 会跟进提供合适的计划信息。",
+      "如你已有会员账户，可稍后登录。"
+    ],
+    "seeProgrammes": "先了解计划"
+  },
+  "events": {
+    "title": "活动与倡议",
+    "subtitle": "即将举行的运动、营养工作坊、家庭计划及社区聚会。"
+  },
+  "about": {
+    "title": "关于与管治",
+    "subtitle": "我们的使命、领导团队，以及对透明融合管治的承诺。"
+  },
+  "impact": {
+    "title": "影响力仪表板",
+    "subtitle": "了解 Love 21 每月如何服务香港家庭。"
+  }
+}

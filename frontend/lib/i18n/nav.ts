@@ -1,0 +1,15 @@
+export const navKeyByHref: Record<string, string> = {
+  "/learn-play": "nav.learn",
+  "/get-involved": "nav.getInvolved",
+  "/impact-dashboard": "nav.impact",
+  "/stories-media": "nav.stories",
+  "/about-governance": "nav.aboutUs",
+  "/our-volunteer": "nav.volunteers",
+  "/donate": "nav.donate",
+  "/join-us": "nav.joinUs",
+  "/our-finance": "nav.ourReports",
+  "/newsletter": "nav.newsletter",
+  "/wishlist": "nav.wishlist",
+  "/members": "nav.members",
+  "/contact-us": "nav.contactUs",
+};

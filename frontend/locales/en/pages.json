@@ -1,0 +1,106 @@
+{
+  "learnPlay": {
+    "title": "Learn",
+    "subtitle": "Educate through shared experiences — bust myths, hear from the community, and go deeper with real stories.",
+    "cta": "Every myth we bust connects to a real Love 21 story — and a way to",
+    "getInvolved": "get involved",
+    "moves": {
+      "title": "21 Moves",
+      "description": "Bust today's myth, practise a real inclusion skill, and journey across Hong Kong with Captain 21.",
+      "badge": "Daily"
+    },
+    "quiz": {
+      "title": "Myth vs Fact Quiz",
+      "description": "A quick 10-question quiz to test what you know about autism, Down syndrome, ADHD, and inclusive practices.",
+      "badge": "Quiz"
+    },
+    "videos": {
+      "title": "Short Videos",
+      "description": "Neurodiversity education clips for families, volunteers, and community partners.",
+      "badge": "Video"
+    },
+    "resources": {
+      "title": "Resources",
+      "description": "Love 21 archive and further reading — real stories and curated neurodiversity articles.",
+      "badge": "Stories"
+    }
+  },
+  "ourStory": {
+    "title": "OUR STORY",
+    "p1": "LOVE 21 is a charity dedicated to empowering the Down syndrome and autistic community in Hong Kong through sport, nutrition, and holistic support programmes.",
+    "p2": "Since the launch of our comprehensive nutrition programme in 2021, we've provided one-on-one nutritional support on top of the sports classes that we've offered.",
+    "p3": "We've also recently expanded into providing counselling support for the parents of our community."
+  },
+  "donate": {
+    "title": "Donate",
+    "subtitle": "Your gift fuels nutrition, sport, and family support for Hong Kong's neurodiverse community."
+  },
+  "contact": {
+    "title": "CONTACT US",
+    "subtitle": "If you'd like to join our programme, donate, volunteer or just find out more information, please get in touch. We'd love to hear from you!",
+    "memberRegistration": "For member registration, please <membersLink>fill out the form here</membersLink>. For volunteering, please check out the <volunteerLink>volunteer page</volunteerLink> for details and registration.",
+    "partnership": "For partnership, please contact Jeff (Founder/CEO): <email>jeff@love21foundation.com</email>",
+    "otherEnquiries": "For other enquiries, please fill out the form or contact us at <email>info@love21foundation.com</email>",
+    "spaceTitle": "Love 21 Space",
+    "spaceAddress": "2/F, Trium Lab, 21 Luk Hop Street, San Po Kong, Kowloon",
+    "officeTitle": "Love 21 Office (for correspondences)",
+    "officeAddress": "1102, 11/F, Trium Lab, 21 Luk Hop Street, San Po Kong, Kowloon"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "subtitle": "Help provide practical tools that Love 21 members need for training, learning, creativity, and everyday participation."
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "subtitle": "Stay updated on programmes, events, and stories from the Love 21 community.",
+    "signupTitle": "Sign up for Love 21 Foundation Newsletter",
+    "unsubscribe": {
+      "title": "Newsletter preferences",
+      "processing": "Processing…",
+      "returnHome": "Return to Love 21"
+    }
+  },
+  "traffic": {
+    "title": "Traffic & Analytics",
+    "subtitle": "Real-time website engagement and impact metrics",
+    "aboutTitle": "About This Data",
+    "aboutBody": "This dashboard pulls from Google Analytics via Looker Studio. Metrics may lag by up to 24 hours."
+  },
+  "shop": {
+    "title": "Wishlist",
+    "subtitle": "Help provide practical tools that Love 21 members need for training, learning, creativity, and everyday participation."
+  },
+  "storiesMedia": {
+    "title": "Stories & Media",
+    "soMuchAbility": "So Much Ability"
+  },
+  "joinUs": {
+    "title": "Join Us",
+    "subtitle": "Internship Opportunities",
+    "subtitleLong": "Become part of the Love 21 community as a member, volunteer, or partner."
+  },
+  "members": {
+    "title": "Members",
+    "subtitle": "Information and resources for Love 21 members and families.",
+    "whatHappensNext": "What happens next",
+    "stepsTitle": "A simple first step",
+    "steps": [
+      "Tell us who you are and how to contact you.",
+      "Love 21 will follow up with the right programme information.",
+      "You can log in later if you already have a member account."
+    ],
+    "seeProgrammes": "See programmes first"
+  },
+  "events": {
+    "title": "Events & Campaigns",
+    "subtitle": "Upcoming sports, nutrition workshops, family programmes, and community gatherings."
+  },
+  "about": {
+    "title": "About & Governance",
+    "subtitle": "Our mission, leadership, and commitment to transparent, inclusive governance."
+  },
+  "impact": {
+    "title": "Impact Dashboard",
+    "subtitle": "See how Love 21 serves families across Hong Kong every month."
+  }
+}
