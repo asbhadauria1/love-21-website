@@ -1,7 +1,9 @@
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 /** Default fetch timeout; AI routes need longer while Modal/vLLM infers. */
-const DEFAULT_REQUEST_TIMEOUT_MS = 12_000;
+const DEFAULT_REQUEST_TIMEOUT_MS = 60_000;
 const AI_REQUEST_TIMEOUT_MS = 120_000;
+const RETRY_DELAY_MS = 7_000;
+const SLOW_REQUEST_NOTICE_DELAY_MS = 8_000;
 const TOKEN_KEY = "love21_token";
 const REFRESH_TOKEN_KEY = "love21_refresh_token";
 const LEGACY_TOKEN_KEY = "hackkit_token";
@@ -540,6 +542,23 @@ export function clearToken() {
 }
 
 let refreshPromise: Promise<boolean> | null = null;
+let activeRequestCount = 0;
+
+function publishRequestStatus(
+  active: boolean,
+  message = "The server is waking up. This may take a little longer than usual.",
+) {
+  if (typeof window === "undefined") return;
+  window.dispatchEvent(
+    new CustomEvent("love21:api-status", {
+      detail: { active, message },
+    }),
+  );
+}
+
+function wait(milliseconds: number) {
+  return new Promise<void>((resolve) => globalThis.setTimeout(resolve, milliseconds));
+}
 
 async function refreshAccessToken(): Promise<boolean> {
   const refreshToken = getRefreshToken();
@@ -595,6 +614,7 @@ export function resolvePostLoginPath(role: Role, nextPath: string | null) {
 type ApiRequestInit = RequestInit & {
   redirectOnUnauthorized?: boolean;
   _retried?: boolean;
+  _networkRetried?: boolean;
   timeoutMs?: number;
 };
 
@@ -623,10 +643,18 @@ async function request<T>(
   const {
     redirectOnUnauthorized = true,
     _retried = false,
+    _networkRetried = false,
     timeoutMs = DEFAULT_REQUEST_TIMEOUT_MS,
     signal: externalSignal,
     ...requestOptions
   } = options;
+  activeRequestCount += 1;
+  let slowRequestTimer: number | undefined;
+  if (typeof window !== "undefined") {
+    slowRequestTimer = window.setTimeout(() => {
+      publishRequestStatus(true);
+    }, SLOW_REQUEST_NOTICE_DELAY_MS);
+  }
   const token = getToken();
   const headers = new Headers(requestOptions.headers);
   headers.set("Content-Type", "application/json");
@@ -692,19 +720,39 @@ async function request<T>(
     return response.json() as Promise<T>;
   } catch (error) {
     if (error instanceof DOMException && error.name === "AbortError") {
+      if (externalSignal?.aborted) throw error;
       if (timeoutMs >= AI_REQUEST_TIMEOUT_MS) {
         throw new Error(
           "This is taking longer than expected. Captain 21 may still be warming up — please try again in a moment.",
         );
       }
+      if (!_networkRetried) {
+        publishRequestStatus(
+          true,
+          "The server is waking up. Retrying automatically in a few seconds.",
+        );
+        await wait(RETRY_DELAY_MS);
+        return request<T>(path, { ...options, _networkRetried: true });
+      }
       throw new Error(
-        "Request timed out. Check that the backend is running and NEXT_PUBLIC_API_URL is correct.",
+        "The server is taking longer than expected to wake up. Please try again in a moment.",
       );
+    }
+    if (!_networkRetried && error instanceof TypeError) {
+      publishRequestStatus(
+        true,
+        "The server is waking up. Retrying automatically in a few seconds.",
+      );
+      await wait(RETRY_DELAY_MS);
+      return request<T>(path, { ...options, _networkRetried: true });
     }
     throw error;
   } finally {
     if (timeoutId !== undefined) window.clearTimeout(timeoutId);
     if (externalSignal) externalSignal.removeEventListener("abort", abortFromExternal);
+    if (slowRequestTimer !== undefined) window.clearTimeout(slowRequestTimer);
+    activeRequestCount -= 1;
+    if (activeRequestCount === 0) publishRequestStatus(false);
   }
 }
 
